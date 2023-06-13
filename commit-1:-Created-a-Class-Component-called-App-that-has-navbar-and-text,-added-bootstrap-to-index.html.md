@@ -1,0 +1,1 @@
+In the 'App.tsx' you can find a class component called App that is being imported in index.html. The App component renders a navbar and sample text. The navbar is created using Bootstrap classes. Necessary Boostrap links are placed inside 'index.html'.
